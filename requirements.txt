@@ -1,0 +1,14 @@
+# Versions the notebooks were last run with (Python 3.14). Older releases of the
+# same libraries will mostly work; XGBoost >= 2.0 is needed for device= and native
+# categorical support, SHAP >= 0.45 for the `shap.plots.*` API used here.
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.6        # root_mean_squared_error needs >= 1.4
+xgboost>=2.0
+shap>=0.45
+matplotlib>=3.8
+seaborn>=0.13
+hyperopt>=0.2.7
+nested-lookup>=0.2.25
+jupyterlab
+ipykernel
