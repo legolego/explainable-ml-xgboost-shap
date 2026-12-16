@@ -1,6 +1,6 @@
 # XGBoost + SHAP: worked examples
 
-Three notebooks on gradient-boosted trees and model explainability, written to be read top to bottom. The emphasis is on *process*: honest train / validation / test splits, explicit baselines, metrics that suit the problem, and explanations you can sanity-check.
+Five notebooks on tree-based models (XGBoost and random forests) and model explainability with SHAP, written to be read top to bottom. The emphasis is on *process*: honest train / validation / test splits, explicit baselines, metrics that suit the problem, and explanations you can sanity-check.
 
 | SHAP beeswarm, churn model | What the model learned about California location |
 |---|---|
